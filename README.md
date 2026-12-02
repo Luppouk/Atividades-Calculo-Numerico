@@ -14,7 +14,7 @@ Atividades de Cálculo Numérico, matéria ministrada pela Prof.ª Raquel J. Lob
 
 
 ## Stencil de Python
-- (stencil_python.pdf)
+- (stencil_python.pdf/)
 
 ## Literatura Matemática
-- (literatura_matematica.md)
+- (literatura_matematica.md/)
