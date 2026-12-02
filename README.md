@@ -12,6 +12,9 @@ Atividades de Cálculo Numérico, matéria ministrada pela Prof.ª Raquel J. Lob
 6. [Gauss e Seidel](atividades/6-Gauss_Seidel/)
 7. [Interpolação Polinomial](atividades/7-Interpolacao_polinomial/)
 
+## Materiais
+
+Uma cópia do conteúdo disponibilizado no github da Professora Raquel Lobosco, no link: https://github.com/rjlobosco/unifesp/
 
 ## Stencil de Python
 - [Stencil de Python](stencil_python.pdf)
