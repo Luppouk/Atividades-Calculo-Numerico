@@ -1,6 +1,6 @@
 # UNIFESP - Cálculo Numérico 2026.2 Noturno
 
-Atividades de Cálculo Numérico, matéria ministrada pela Prof.ª Raquel J. Lobosco.
+Material desenvolvido durante a unidade curricular Cálculo Numérico, matéria ministrada pela Prof.ª Raquel J. Lobosco.
 
 ## Atividades
 
@@ -12,9 +12,9 @@ Atividades de Cálculo Numérico, matéria ministrada pela Prof.ª Raquel J. Lob
 6. [Gauss e Seidel](atividades/6-Gauss_Seidel/)
 7. [Interpolação Polinomial](atividades/7-Interpolacao_polinomial/)
 
-## Materiais
+## Material
 
-Uma cópia do conteúdo disponibilizado no github da Professora Raquel Lobosco, no link: https://github.com/rjlobosco/unifesp/
+Uma cópia do conteúdo disponibilizado no github da professora, no link: https://github.com/rjlobosco/unifesp/
 
 ## Stencil de Python
 - [Stencil de Python](stencil_python.pdf)
